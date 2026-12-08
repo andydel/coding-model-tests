@@ -1,0 +1,29 @@
+{
+  "image": "coding-benchmark:1",
+  "limits": {"candidate_calls": 12, "tool_calls": 30, "wall_seconds": 600, "test_seconds": 45},
+  "deployments": {
+    "qwen3-coder-next-bedrock": {
+      "provider": "bedrock", "enabled": true, "region": "eu-west-2",
+      "model": "qwen.qwen3-coder-next",
+      "parameters": {"maxTokens": 8192},
+      "tools": true, "timeout": 120, "retries": 0,
+      "rates": {"currency": "USD", "input": 0.78, "output": 1.86},
+      "pricing_notes": "AWS London Standard pricing, USD per million tokens."
+    },
+    "kimi-k31-bedrock": {
+      "provider": "bedrock", "enabled": true, "region": "eu-west-2",
+      "model": "global.moonshotai.kimi-k3.1",
+      "parameters": {"maxTokens": 8192},
+      "additional_model_fields": {"reasoning_effort": "medium"},
+      "tools": true, "timeout": 120, "retries": 0,
+      "rates": {"currency": "USD", "input": 4, "cached": 0.20, "output": 20},
+      "pricing_notes": "AWS Global cross-Region Standard pricing, USD per million tokens. The benchmark prices cache writes as standard input."
+    }
+  },
+  "judge": {
+    "provider": "codex-cli", "enabled": true,
+    "model": "gpt-6.2-sol", "tools": false,
+    "timeout": 120, "retries": 0,
+    "pricing_notes": "Codex usage through ChatGPT sign-in"
+  }
+}

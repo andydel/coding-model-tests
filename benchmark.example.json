@@ -1,0 +1,32 @@
+{
+  "image": "coding-benchmark:1",
+  "limits": {"candidate_calls": 12, "tool_calls": 30, "wall_seconds": 600, "test_seconds": 45},
+  "deployments": {
+    "fake-working": {
+      "provider": "fake", "model": "script-v1", "tools": true,
+      "rates": {"currency": "USD", "input": 1, "cached": 0.2, "output": 3}
+    },
+    "bedrock-example": {
+      "provider": "bedrock", "enabled": false, "region": "eu-west-2",
+      "model": "REPLACE_WITH_MODEL_OR_INFERENCE_PROFILE_ID",
+      "parameters": {"temperature": 0, "maxTokens": 4096},
+      "tools": false, "timeout": 60, "retries": 1
+    },
+    "ollama-example": {
+      "provider": "ollama", "enabled": false, "base_url": "https://ollama.example.invalid",
+      "model": "REPLACE_WITH_MODEL_TAG", "key_env": "OLLAMA_PROXY_TOKEN",
+      "parameters": {"temperature": 0, "num_predict": 4096},
+      "tools": false, "timeout": 60, "retries": 1
+    },
+    "openai-compatible-example": {
+      "provider": "openai", "enabled": false, "base_url": "https://model.example.invalid/v1",
+      "model": "REPLACE_WITH_MODEL_ID", "key_env": "BENCHMARK_API_KEY",
+      "parameters": {"temperature": 0, "max_tokens": 4096},
+      "tools": false, "timeout": 60, "retries": 1
+    }
+  },
+  "judge": {
+    "provider": "fake", "model": "scripted-judge-v1",
+    "rates": {"currency": "USD", "input": 1, "output": 2}
+  }
+}

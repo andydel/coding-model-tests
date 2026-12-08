@@ -1,0 +1,23 @@
+{
+  "image": "coding-benchmark:1",
+  "limits": {"candidate_calls": 12, "tool_calls": 30, "wall_seconds": 600, "test_seconds": 45},
+  "deployments": {
+    "inkling2-mini-iq4-nl-runpod": {
+      "provider": "ollama", "enabled": true,
+      "base_url": "http://localhost:11435",
+      "model": "inkling-2-mini",
+      "revision": "7a228e6f7e559f9de447e4b5b7d0127b64b5747e18034d64e46e5908027cb8ba",
+      "size": "26.1B", "quantisation": "IQ4_NL",
+      "scenario": "RunPod, NVIDIA RTX PRO 6000 Blackwell, 96 GB VRAM",
+      "parameters": {"temperature": 0, "num_predict": 8192},
+      "tools": true, "timeout": 120, "retries": 0,
+      "pricing_notes": "RunPod hardware rates were not supplied."
+    }
+  },
+  "judge": {
+    "provider": "codex-cli", "enabled": true,
+    "model": "gpt-6.2-sol", "tools": false,
+    "timeout": 120, "retries": 0,
+    "pricing_notes": "Codex usage through ChatGPT sign-in"
+  }
+}

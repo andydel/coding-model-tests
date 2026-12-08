@@ -1,0 +1,35 @@
+{
+  "image": "coding-benchmark:1",
+  "limits": {
+    "candidate_calls": 12,
+    "tool_calls": 30,
+    "wall_seconds": 600,
+    "test_seconds": 45
+  },
+  "deployments": {
+    "mistral-large-4-ollama-cloud": {
+      "provider": "ollama",
+      "enabled": true,
+      "base_url": "http://127.0.0.1:11434",
+      "model": "mistral-large-4:cloud",
+      "size": "1.05T",
+      "parameters": {
+        "temperature": 0,
+        "num_predict": 8192
+      },
+      "tools": true,
+      "timeout": 120,
+      "retries": 0,
+      "pricing_notes": "Ollama Cloud through local Ollama sign-in. No subscription charges are estimated."
+    }
+  },
+  "judge": {
+    "provider": "codex-cli",
+    "enabled": true,
+    "model": "gpt-6.2-sol",
+    "tools": false,
+    "timeout": 120,
+    "retries": 0,
+    "pricing_notes": "Codex usage through ChatGPT sign-in"
+  }
+}

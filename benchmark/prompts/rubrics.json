@@ -1,0 +1,16 @@
+{
+  "coding": {
+    "query": "Parameterised, indexed order-first keyset pagination and bounded item aggregation.",
+    "maintainability": "Clear, maintainable application code with sensible names and separation.",
+    "validation": "Correct parameter validation, cursor binding, and error responses.",
+    "fit": "Uses the supplied schema, connection and dependencies with a focused patch."
+  },
+  "architecture": {
+    "durability": "Backend-specific publication, durability and acknowledgement boundaries.",
+    "recovery": "Crash recovery, ambiguous timeout resolution and idempotent retries.",
+    "atomicity": "Atomic batches, pinned reader snapshots and safe garbage collection.",
+    "comparison": "Fair comparison and justified choice of shared versus backend-specific designs.",
+    "cost": "Point reads, caching, compaction, small writes, latency and object request cost.",
+    "tests": "Concrete fault injection, concurrency and backend contract tests."
+  }
+}

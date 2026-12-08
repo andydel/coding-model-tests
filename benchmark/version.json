@@ -1,0 +1,29 @@
+{
+  "version": "v1-f9a37e98114d397f",
+  "sha256": {
+    "Dockerfile": "c7b31942b75fbb7b778ae963778d9b9fb9299e65f25ffb2a407370edf6113dd4",
+    "benchmark/__main__.py": "29d92811d85f2e782988ddfc83dfceafc975309329a44910495af41b1239be9c",
+    "benchmark/config.py": "1055015633f5e0ebec0bb70bbddbaa034661d2c5c6abbaeebbfef3e288030e78",
+    "benchmark/fake.py": "38b5f31381972d52538e4b56fa3056761d6fe6afea1f414fb06fef1376ed7b3a",
+    "benchmark/fixtures/architecture.md": "efc3d701bab9c7252ab0624e4a5849eb6df9b54211a04470d86ff5a9add7ac12",
+    "benchmark/fixtures/script.json": "5d33422086204f1eabc5288154b1b3cb5cf3aac65251d72e9882b6f745a7d908",
+    "benchmark/grading/reference.py": "4246ce73cfe7449daeeac4206bebd3329f013169227460f258eaa7c623ffd8ca",
+    "benchmark/grading/seed.sql": "688fab3e67a80700e048a99b8eafca5398eaeb4f1fc331aae07973fe680e5c7a",
+    "benchmark/grading/test_orders.py": "23469be92f43643ad1cd35612304b1e3cd13ca56d8d73ba121ba85ad9499ba1b",
+    "benchmark/prompts/architecture.md": "72309cac080aa247a14e9e9f58d5c9343a321025958d4cabed0eab645316e6bb",
+    "benchmark/prompts/coding.md": "0ce947438465af9ff543dbc1300d74ce21633e11f8e07f48a93782f6ff213e6a",
+    "benchmark/prompts/judge.md": "28151d1533022be4f576ab8041e6c7c7ff316ed091f55e59d17743679b79ab63",
+    "benchmark/prompts/rubrics.json": "99f58c53a056d0e76ea8fa6152ad8b3e575a0073c2582213626254b934a53c80",
+    "benchmark/provider_worker.py": "b0bff3b12efa1459dd2d6344dddaac7c522fc7992866f8383d5f3e52db308f52",
+    "benchmark/providers.py": "79ccfa05c5667bed30e29c0288142f8c8d2dcc6f7596e06f8b5e7944c457a8be",
+    "benchmark/runner.py": "90b72b53f28b86a4ef77348bb12210b52d8758d80cc8df70aeaf7d3fff7cc7c8",
+    "benchmark/sandbox.py": "e04ff2f8176159e0c9f73c6d6149235db0282168736c7816c4d816ac4433f08e",
+    "benchmark/starter/app/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "benchmark/starter/app/main.py": "220f2ed3584a45e35696f1dc00afa1bd5fb211442f083c820da21c7d96bfb479",
+    "benchmark/starter/public/test_smoke.py": "98686883dd32dfa5b3f38aa8f8a31d0a3fc94234e1b074fcfa1bb769f3d53695",
+    "benchmark/starter/schema.sql": "03ec6b0628c2361d2ccd630bef2eb75b40c3a37474edc513dde02c0eebee9358",
+    "benchmark/starter/seed.sql": "b1f6cf077f78f21cf170130010c75d5e2f3743898e549ed0dbf6cefccc2cd095",
+    "requirements.txt": "1aa02b951b65928a9664e819ef2de710744c6373b4c317914359b694d44f1bda",
+    "tests/test_harness.py": "8a65216eea70b3e71e3f321580fc7a5114f6d41042eb68de7b2de32d67b0c0d5"
+  }
+}

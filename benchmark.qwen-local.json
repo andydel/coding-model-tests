@@ -1,0 +1,20 @@
+{
+  "image": "coding-benchmark:1",
+  "limits": {"candidate_calls": 12, "tool_calls": 30, "wall_seconds": 600, "test_seconds": 45},
+  "deployments": {
+    "qwen-local": {
+      "provider": "ollama", "enabled": true,
+      "base_url": "http://127.0.0.1:11434",
+      "model": "qwen:latest", "revision": "d53d04290064", "size": "4B", "quantisation": "Q4_0",
+      "parameters": {"temperature": 0, "num_ctx": 8192, "num_predict": 4096},
+      "tools": false, "timeout": 120, "retries": 0,
+      "pricing_notes": "Local Ollama inference with no per-token billing"
+    }
+  },
+  "judge": {
+    "provider": "codex-cli", "enabled": true,
+    "model": "gpt-6.2-sol", "tools": false,
+    "timeout": 120, "retries": 0,
+    "pricing_notes": "Codex usage through ChatGPT sign-in"
+  }
+}

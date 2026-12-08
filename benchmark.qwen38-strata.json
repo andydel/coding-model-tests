@@ -1,0 +1,21 @@
+{
+  "image": "coding-benchmark:1",
+  "limits": {"candidate_calls": 12, "tool_calls": 30, "wall_seconds": 14400, "test_seconds": 45},
+  "deployments": {
+    "qwen38-strata": {
+      "provider": "openai", "enabled": true,
+      "base_url": "http://127.0.0.1:18500/v1",
+      "model": "qwen3.8-flash-next-q2_0", "quantisation": "Q2_0",
+      "key_env": "STRATA_BENCHMARK_API_KEY",
+      "parameters": {"temperature": 0, "max_tokens": 8192, "reasoning_budget_tokens": 4096},
+      "tools": true, "timeout": 3600, "retries": 0,
+      "pricing_notes": "Local Strata inference with no per-token billing"
+    }
+  },
+  "judge": {
+    "provider": "codex-cli", "enabled": true,
+    "model": "gpt-6.2-sol", "tools": false,
+    "timeout": 120, "retries": 0,
+    "pricing_notes": "Codex usage through ChatGPT sign-in"
+  }
+}

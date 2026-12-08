@@ -1,0 +1,5 @@
+{
+  "coding": ["list_files", "read_file", "write_file", "smoke_test", "submit"],
+  "usage": {"input": 30, "output": 10, "cached": 4, "reasoning": 2},
+  "judge_score": 3
+}
