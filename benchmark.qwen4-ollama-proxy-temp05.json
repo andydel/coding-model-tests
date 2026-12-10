@@ -1,0 +1,37 @@
+{
+  "image": "coding-benchmark:1",
+  "limits": {
+    "candidate_calls": 12,
+    "tool_calls": 30,
+    "wall_seconds": 600,
+    "test_seconds": 45
+  },
+  "deployments": {
+    "qwen4-q4-k-m-ollama-proxy": {
+      "provider": "ollama",
+      "enabled": true,
+      "base_url": "http://127.0.0.1:11435",
+      "model": "qwen4:35b-a3b-q4_K_M",
+      "revision": "2590105c1e3ff8b0af8a47323af2ad954b1d4d547ff93b56ec765f9967d397cd",
+      "quantisation": "Q4_K_M",
+      "scenario": "Remote Ollama via localhost proxy",
+      "parameters": {
+        "temperature": 0.5,
+        "num_predict": 8192
+      },
+      "tools": true,
+      "timeout": 120,
+      "retries": 0,
+      "pricing_notes": "Remote inference hardware and rates were not supplied."
+    }
+  },
+  "judge": {
+    "provider": "codex-cli",
+    "enabled": true,
+    "model": "gpt-6.2-sol",
+    "tools": false,
+    "timeout": 120,
+    "retries": 0,
+    "pricing_notes": "Codex usage through ChatGPT sign-in"
+  }
+}
